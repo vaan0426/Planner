@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+app_data/
+backend/config.env
+.env
+.env.*
+*.sqlite3
+private_data/
+*.zip
+*.log
+tests/*_result.json
+tests/backend_test_results22.json

@@ -1,0 +1,2 @@
+﻿name;vat;number;reference;cargo;pallets;weightKg;loadAddress;loadAt;unloadAddress;unloadAt;adr;commercialType
+Примерен клиент;BG000000022;DEMO-NEW-22;REF-22;Пакетирани стоки;24;18000;GR Солун;2026-11-20T08:00;DE Берлин;2026-11-22T12:00;не;spot
