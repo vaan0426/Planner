@@ -46,5 +46,7 @@
   "total_checks": 33,
   "browser_layout_tested": false,
   "live_services_tested": false,
-  "documentation_pages": 21
+  "documentation_pages": 21,
+  "browser_startup_checked": true,
+  "browser_startup_date": "2026-12-04"
 }

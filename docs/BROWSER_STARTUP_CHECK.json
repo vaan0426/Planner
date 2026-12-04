@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-04",
+  "browser": "Chromium, managed preview",
+  "normal_start": true,
+  "general_calendar": true,
+  "orders_module": true,
+  "startup_failure_message": true,
+  "unchanged_source_records": 438,
+  "layout_preserved": true,
+  "note": "Observed browser startup and navigation; no live telematics/mail verification."
+}

@@ -3164,3 +3164,4 @@ function loadHash(){
   show(m&&(D.pages[m[1]]||[15,16].includes(Number(m[1])))?Number(m[1]):1,m?.[2]||'',false,null,raw||'');
 }
 loadHash();
+if(window.CEE_BOOT)window.CEE_BOOT.ready();
